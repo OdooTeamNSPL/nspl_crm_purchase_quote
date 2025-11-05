@@ -17,15 +17,16 @@ class CrmPurchaseLine(models.Model):
         for line in self:
             if line.product_id:
                 line.name = line.product_id.name
-                line.product_uom = line.product_id.uom_po_id.id
+                line.product_uom = line.product_id.uom_id.id
                 vendor = line.vendor_id or line.lead_id.partner_id
                 seller = line.product_id._select_seller(
                     partner_id=vendor,
                     quantity=line.product_qty,
                     date=None,
-                    uom_id=line.product_id.uom_po_id
+                    uom_id=line.product_id.uom_id
                 )
                 if seller and seller.price:
                     line.price_unit = seller.price
                 else:
                     line.price_unit = line.product_id.standard_price
+

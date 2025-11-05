@@ -31,7 +31,8 @@ class CrmLead(models.Model):
                             'product_id': l.product_id.id,
                             'name': l.name or l.product_id.name,
                             'product_qty': l.product_qty,
-                            'product_uom': l.product_uom.id or l.product_id.uom_po_id.id,
+                            'product_uom_id': l.product_uom.id or l.product_id.uom_id.id,
+
                             'price_unit': l.price_unit,
                             'date_planned': fields.Datetime.now(),
                         }) for l in lines

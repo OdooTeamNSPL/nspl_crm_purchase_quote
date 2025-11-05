@@ -1,6 +1,6 @@
 {
     'name': 'Purchase Quote from CRM LEAD/Opportunity',
-    'version': '18.0',
+    'version': '19.0.1',
     'summary': 'Create Purchase Quotations directly from CRM Opportunities.',
     'description': """
 Bridge the gap between CRM and Purchase by allowing users to create purchase quotations directly from opportunities. 
@@ -10,6 +10,8 @@ and improving efficiency across sales and procurement workflows.
     'category': 'Sales/CRM',
     'sequence': 2,
     'author': 'Namah Softech Private Limited',
+    'maintainer': 'Namah Softech Private Limited',
+    'contributors': 'Mohit Nare',
     'website': 'http://namahsoftech.com/',
     'license': 'OPL-1',
     'price': 9.99,
